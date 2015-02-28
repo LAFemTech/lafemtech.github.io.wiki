@@ -18,9 +18,9 @@ Note: This is a working page with notes on resources, etc. Work in Progress!
 
 
 ## Coding Bootcamps 
-Hackbright (SF)
-Sabio (Culver City) .NET/JavaScript
-General Assembly (Santa Monica, Downtown LA) Ruby on Rails/JavaScript
+- Hackbright (SF)
+- Sabio (Culver City) .NET/JavaScript
+- General Assembly (Santa Monica, Downtown LA) Ruby on Rails/JavaScript
 
 
 ## Youth 
