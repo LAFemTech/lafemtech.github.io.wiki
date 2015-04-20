@@ -1,3 +1,3 @@
 ### * Welcome to the wiki! * 
 
-This is a community project and we welcome any positive input, contributions, or support!
+This is a community project and we welcome any positive input, contributions, or support! Check out the links on the left. This will eventually be moved into GitHub Pages and given a nice facelift. 
