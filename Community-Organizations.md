@@ -21,3 +21,10 @@ Girl Geek Dinners
 SWE - Society of Women Engineers
 
 WITI - Women In Tech International
+
+
+
+### Global Women's/Girls Organizations 
+_There may be a better place/category for this_
+
+GirlUp (UN) | [Twitter](https://twitter.com/GirlUp)
