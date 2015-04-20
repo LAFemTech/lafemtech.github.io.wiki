@@ -1,8 +1,8 @@
 ### Tech 
 
-[DIY Girls](www.diygirls.org)
+[DIY Girls](http://www.diygirls.org)
 
-[Girls in Tech LA](www.girlsintechla.org)
+[Girls in Tech LA](http://www.girlsintechla.org)
 
 Girls in Tech OC 
 
@@ -10,7 +10,7 @@ Girl Geek Dinners
 
 [Pasadena Women in Tech] (http://www.pasadenawomenintech.com/) | [Meetup](http://www.meetup.com/PasWomeninTech/)
 
-[Women in Gaming International](www.womeningamesinternational.org)
+[Women in Gaming International](http://www.womeningamesinternational.org)
 
 
 ### Professional Organizations
