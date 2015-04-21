@@ -12,6 +12,7 @@ Girl Geek Dinners
 
 [Women in Gaming International](http://www.womeningamesinternational.org)
 
+LinuxChix
 
 ### Professional Organizations
 [Anita Borg Institute Systers](http://anitaborg.org/get-involved/systers/) 
@@ -22,7 +23,7 @@ SWE - Society of Women Engineers
 
 WITI - Women In Tech International
 
-
+[National Center for Women & Information Technology](https://www.ncwit.org/)
 
 ### Global Women's/Girls Organizations 
 _There may be a better place/category for this_
