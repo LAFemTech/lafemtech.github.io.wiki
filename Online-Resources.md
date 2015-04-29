@@ -4,3 +4,5 @@
 
 ### Groups & Online Communities 
 
+### Lists
+https://medium.com/@WomenOfSiliconValley 
