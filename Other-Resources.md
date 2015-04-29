@@ -16,10 +16,12 @@ Commission on the Status of Women
 
 ### Websites 
 
+http://itwasneveradress.com/
+
 http://femgineer.com/
 
 http://www.5050leadership.org/
 
-http://seejane.org/
+[Geena Davis Institute for Gender and Diversity in Media](http://seejane.org)
 
 http://sitwithme.org/
