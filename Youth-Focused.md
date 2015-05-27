@@ -28,3 +28,5 @@ http://www.stemadvantage.org/about-us/
 www.teachingkidsprogramming.com
 
 PlayWerks
+
+[CoderDojo](https://coderdojo.com/)
