@@ -2,26 +2,27 @@ Note: This is a working page with notes on resources, etc. Work in Progress!
 
 ## Local Women's Coding Groups 
 
-- [Girl Develop It](http://girldevelopit.com)
+- [Girl Develop It LA](http://girldevelopit.com)
 - [LA Womens Ruby on Rails](http://www.meetup.com/Los-Angeles-Womens-Ruby-on-Rails-Group)
 - [LA Womens Ruby on Rails - Eastside](http://www.meetup.com/LA-Eastside-Ruby-Rails-Study-Group/)
 - [LA Womens Ruby on Rails - Westside](http://www.meetup.com/Westside-Rails-Study-Group/)
-- [LA Womens Ruby on Rails - SF Valley](victwyh@yahoo.com)  Contact Vicki Wilson 
+- [Women Who Code LA Rails Study Group - SF Valley](http://www.meetup.com/Women-Who-Code-LA/events/222655356/)  Contact Vicki Wilson 
 - [PyLadies LA](www.pyladies.com/locations/la) | [Meetup](www.meetup.com/Pyladies-LA)
-- [Women Who Code](http://www.meetup.com/Women-Who-Code-LA/)
-
-
-## Other Local Coding groups
+- [Women Who Code LA](http://www.meetup.com/Women-Who-Code-LA/)
+- [Black Women in Tech LA](http://www.meetup.com/Black-Women-in-Technology-LA/)
 - [Learn to Code With Us](http://www.learntocodewithus.com/resources)
-
+- [Ruby Book Club](http://www.meetup.com/laruby/)
 
 ## Coding Bootcamps 
-- Hackbright (SF)
-- Sabio (Culver City) .NET/JavaScript
-- General Assembly (Santa Monica, Downtown LA) Ruby on Rails/JavaScript
-
+- [Sabio](http://sabio.la) (Culver City) .NET/JavaScript
+- [General Assembly](http://generalassemb.ly) (Santa Monica, Downtown LA) Ruby on Rails/JavaScript
+- [CodeSmith](http://codesmith.io/) (Marina del Rey) Ruby on Rails/JavaScript
+- [CodeDistrict](http://codedistrict.io/) (Torrance) Angular/JavaScript
 
 ## Youth 
+- [DIY Girls](http://diygirls.org)
+- [Urban TxT](http://exploringtech.org/)
+- [9Dots](http://9dots.org/)
 - http://coderdojo.com 
 - http://www.computerclubhouse.org
 - [Girls Who Code](http://www.girlswhocode.com)
@@ -31,7 +32,6 @@ Note: This is a working page with notes on resources, etc. Work in Progress!
 - [RailsGirls](http://railsgirls.com/events)
 
 ## Groups without LA Presence
-- [Black Girls Code](www.blackgirlscode.com) 
 - [Ladies Learning Code](http://ladieslearningcode.com)
 
 ## Online Coding Resources 
