@@ -4,6 +4,9 @@ Note: This is a working page with notes on resources, etc. Work in Progress!
 
 - [Girl Develop It](http://girldevelopit.com)
 - [LA Womens Ruby on Rails](http://www.meetup.com/Los-Angeles-Womens-Ruby-on-Rails-Group)
+- [LA Womens Ruby on Rails - Eastside](http://www.meetup.com/LA-Eastside-Ruby-Rails-Study-Group/)
+- [LA Womens Ruby on Rails - Westside](http://www.meetup.com/Westside-Rails-Study-Group/)
+- [LA Womens Ruby on Rails - SF Valley] Contact Vicki Wilson (victwyh@yahoo.com)
 - [PyLadies LA](www.pyladies.com/locations/la) | [Meetup](www.meetup.com/Pyladies-LA)
 - [Women Who Code](http://www.meetup.com/Women-Who-Code-LA/)
 
