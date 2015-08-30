@@ -15,7 +15,7 @@ Girl Geek Dinners
 LinuxChix
 
 ### Professional Organizations
-[Anita Borg Institute Systers](http://anitaborg.org/get-involved/systers/) 
+[Anita Borg Institute Systers](http://anitaborg.org/get-involved/systers/) *
 
 [AWC - Association for Women in Computing](http://www.awc-hq.org/home.html)
 
@@ -29,3 +29,5 @@ WITI - Women In Tech International
 _There may be a better place/category for this_
 
 GirlUp (UN) | [Twitter](https://twitter.com/GirlUp)
+---
+* support for local chapters, none currently available in LA [ABI.local](http://anitaborg.org/dot-local/)
