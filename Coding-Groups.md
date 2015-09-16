@@ -18,6 +18,8 @@ Note: This is a working page with notes on resources, etc. Work in Progress!
 - [General Assembly](http://generalassemb.ly) (Santa Monica, Downtown LA) Ruby on Rails/JavaScript
 - [CodeSmith](http://codesmith.io/) (Marina del Rey) Ruby on Rails/JavaScript
 - [CodeDistrict](http://codedistrict.io/) (Torrance) Angular/JavaScript
+- [Maker Square](http://www.makersquare.com/) (Santa Monica) Node/Angular/Javascript _may have scholarships for women at the LA campus_
+
 
 ## Youth 
 - [DIY Girls](http://diygirls.org)
