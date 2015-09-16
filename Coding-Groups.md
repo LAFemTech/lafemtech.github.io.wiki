@@ -29,6 +29,7 @@ Note: This is a working page with notes on resources, etc. Work in Progress!
 - http://www.computerclubhouse.org
 - [Girls Who Code](http://www.girlswhocode.com)
 - https://squareup.com/code-camp
+- [Hacker Fund](http://hacker.fund/)
 
 ## Events 
 - [RailsGirls](http://railsgirls.com/events)
