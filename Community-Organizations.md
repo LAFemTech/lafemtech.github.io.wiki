@@ -25,9 +25,16 @@ WITI - Women In Tech International
 
 [National Center for Women & Information Technology](https://www.ncwit.org/)
 
+### Open Source
+http://wiki.ubuntu-women.org/
+
+https://www.os4w.org
+
+
 ### Global Women's/Girls Organizations 
 _There may be a better place/category for this_
 
 GirlUp (UN) | [Twitter](https://twitter.com/GirlUp)
+
 ---
 * support for local chapters, none currently available in LA [ABI.local](http://anitaborg.org/dot-local/)
