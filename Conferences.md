@@ -6,9 +6,11 @@ Wonder Women Tech
 
 [Grace Hopper Conference](http://gracehopper.org/)
 
+UCLA Conference to Advance Women in Tech  
+Wonder Women Tech [est 2015]  
 
 ### Tech Conferences
-Tiara Con
+Tiara Con  
 Write Speak Code
 
 ### Women's Conferences
