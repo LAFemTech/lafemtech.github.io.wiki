@@ -30,3 +30,9 @@ www.teachingkidsprogramming.com
 PlayWerks
 
 [CoderDojo](https://coderdojo.com/)
+
+
+# Events 
+
+http://www.genheration.com/  
+http://geekgirltechcon.com/  
