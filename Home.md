@@ -4,6 +4,6 @@ This is a community project and we welcome any positive input, contributions, or
 
 # to-do
 determine how to list/track communication channels, such as: 
-slack groups
-irc channels
-forums
+- slack groups
+- irc channels
+- forums
