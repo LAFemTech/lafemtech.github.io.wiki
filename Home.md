@@ -7,3 +7,6 @@ determine how to list/track communication channels, such as:
 - slack groups
 - irc channels
 - forums
+
+Also add...#hashtags and campaigns
+Other Social Media Groups
