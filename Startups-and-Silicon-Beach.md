@@ -6,3 +6,5 @@ Women Tech Entrepreneurs
 Chick Launcher  
 
 http://www.sheeo.world/
+http://www.sheworx.co/
+SheWorx is a global collective of ambitious female entrepreneurs redefining leadership.
